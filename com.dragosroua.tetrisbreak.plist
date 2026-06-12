@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.dragosroua.tetrisbreak</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/dragosroua/bin/tetris-break/tetris-daemon.sh</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+</dict>
+</plist>
+<!--
+Install:
+  mkdir -p ~/bin/tetris-break && cp tetris.py tetris-break.sh tetris-daemon.sh ~/bin/tetris-break/
+  chmod +x ~/bin/tetris-break/*.sh
+  cp com.dragosroua.tetrisbreak.plist ~/Library/LaunchAgents/
+  launchctl load ~/Library/LaunchAgents/com.dragosroua.tetrisbreak.plist
+
+Uninstall:
+  launchctl unload ~/Library/LaunchAgents/com.dragosroua.tetrisbreak.plist
+-->
